@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 204 41.176% 13.333%;
+
+    --card: 200 20% 96%;
+    --card-foreground: 204 41.176% 13.333%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 204 41.176% 13.333%;
+
+    --primary: 204 41.176% 13.333%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 20% 94%;
+    --secondary-foreground: 204 41.176% 13.333%;
+
+    --muted: 200 15% 92%;
+    --muted-foreground: 204 16% 38%;
+
+    --accent: 23.607 54.867% 56.078%;
+    --accent-foreground: 204 41.176% 13.333%;
+
+    --destructive: 0 46% 49%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 16% 86%;
+    --input: 200 16% 86%;
+    --ring: 23.607 54.867% 56.078%;
+
+    --radius: 0.5rem;
+
+    --copper: 23.607 54.867% 56.078%;
+    --petroleum: 204 41.176% 13.333%;
+    --section-soft: 200 20% 97%;
+    --whatsapp: 142 70% 49%;
+    --on-dark: 0 0% 100%;
+    --on-dark-muted: 200 16% 78%;
+    --dark-border: 204 22% 29%;
+    --dark-muted: 204 30% 20%;
+    --shadow-whatsapp: 0 4px 20px hsl(var(--whatsapp) / 0.3);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 204 41.176% 13.333%;
+    --sidebar-primary: 204 41.176% 13.333%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 20% 94%;
+    --sidebar-accent-foreground: 204 41.176% 13.333%;
+    --sidebar-border: 200 16% 86%;
+    --sidebar-ring: 23.607 54.867% 56.078%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    letter-spacing: 0;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 5rem; }
+  body { font-variant-numeric: tabular-nums; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .brand-inverse {
+    --background: var(--petroleum);
+    --card: var(--petroleum);
+    --foreground: var(--on-dark);
+    --primary: var(--on-dark);
+    --primary-foreground: var(--petroleum);
+    --muted-foreground: var(--on-dark-muted);
+    --border: var(--dark-border);
+    --muted: var(--dark-muted);
+  }
+  .shadow-whatsapp { box-shadow: var(--shadow-whatsapp); }
+}

@@ -1,0 +1,4 @@
+- [x] Remover a seção de ebooks, a guia Produtos e os links associados.
+- [x] Remover a frase promocional abaixo dos botões do contato final.
+- [x] Suavizar a transição entre o texto do topo e a foto com um degradê azul-petróleo.
+- [x] Conferir o topo, o contato final e a navegação em computador e celular.

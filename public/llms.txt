@@ -1,0 +1,9 @@
+# LOGOS Inteligência de Negócios
+
+> Consultoria de Business Intelligence, Power BI e automação de processos para empresas que querem tomar decisões baseadas em dados.
+
+A LOGOS atua em Curitiba/PR ajudando empresas a transformar dados em decisões através de dashboards em Power BI, automações e produtos de inteligência de negócios.
+
+## Pages
+
+- [Início](/): Visão geral dos serviços, portfólio, processo, sobre e contato da LOGOS Inteligência de Negócios.
